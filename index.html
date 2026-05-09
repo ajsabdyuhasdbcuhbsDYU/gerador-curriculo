@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Currículo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Currículo</h1>
+        <form id="form-curriculo">
+            <div class="campo">
+                <label>Nome:</label>
+                <input type="text" id="nome" required>
+            </div>
+            <div class="campo">
+                <label>Cargo Desejado:</label>
+                <input type="text" id="cargo" required>
+            </div>
+            <div class="campo">
+                <label>Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="campo">
+                <label>Experiências:</label>
+                <textarea id="experiencia" rows="5"></textarea>
+            </div>
+            <button type="submit">Gerar Currículo PDF</button>
+        </form>
+        <div id="preview-curriculo"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
